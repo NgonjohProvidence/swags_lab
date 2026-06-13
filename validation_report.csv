@@ -1,0 +1,25 @@
+Username,Status,ExecutionDurationSeconds,Notes
+standard_user,PASS,9.02,
+problem_user,FAIL,18.96,"Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff749a8fd95+15395]
+	chromedriver!GetHandleVerifier [0x7ff749a8fdf0+153f0]
+	chromedriver!(No symbol) [0x7ff7495c78fd]
+	chromedriver!(No symbol) [0x7ff749621479]
+	chromedriver!(No symbol) [0x7ff74962177c]
+	chromedriver!(No symbol) [0x7ff749671ef7]
+	chromedriver!(No symbol) [0x7ff74966eaeb]
+	chromedriver!(No symbol) [0x7ff749613a58]
+	chromedriver!(No symbol) [0x7ff749614953]
+	chromedriver!GetHandleVerifier [0x7ff74a055511+5dab11]
+	chromedriver!GetHandleVerifier [0x7ff74a04f8fb+5d4efb]
+	chromedriver!GetHandleVerifier [0x7ff74a073205+5f8805]
+	chromedriver!GetHandleVerifier [0x7ff749aacc6e+3226e]
+	chromedriver!GetHandleVerifier [0x7ff749ab562c+3ac2c]
+	chromedriver!GetHandleVerifier [0x7ff749a99984+1ef84]
+	chromedriver!GetHandleVerifier [0x7ff749a99b14+1f114]
+	chromedriver!GetHandleVerifier [0x7ff749a7ca77+2077]
+	KERNEL32!BaseThreadInitThunk [0x7fff440953e0+10]
+	ntdll!RtlUserThreadStart [0x7fff4430485b+2b]
+"
+performance_glitch_user,FAIL,28.36,System threshold execution caught timeout failure!
